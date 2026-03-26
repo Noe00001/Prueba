@@ -1,0 +1,429 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  background-color: #b2b2a8;
+  color: #3f3b37;
+  font-family: "PP Neue Montreal", sans-serif;
+  font-size: max(1.6rem, 10px);
+  line-height: 1;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+img picture {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: currentColor;
+  text-decoration: none;
+  transition: all .4s cubic-bezier(.215,.61,.355,1);
+}
+
+a:hover {
+  opacity: 0.6;
+}
+
+::selection {
+  background: #db4c44cc;
+  color: #fff;
+}
+
+
+.grid-13 {
+  display: grid;
+  grid-template-columns: repeat(13, minmax(0, 1fr));
+  grid-auto-flow: dense;
+}
+
+.grid-15 {
+  display: grid;
+  grid-template-columns: repeat(15, minmax(0, 1fr));
+  grid-auto-flow: dense;
+}
+
+.col-full {
+  grid-column: 1 / -1 
+}
+
+.col-6 {
+  grid-column: auto / span 6;
+}
+
+.col-9 {
+  grid-column: auto / span 9;
+}
+
+
+.card {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  height: 45rem;
+  padding: 2rem;
+  border-bottom-right-radius: 2.8rem;
+  overflow: hidden;
+  position: relative;
+}
+
+.card > * {
+  width: 50%;
+}
+
+.card .b-left {
+  width: 75%;
+}
+
+.card .b-right {
+  width: 25%;
+  text-align: right;
+}
+
+
+header {
+  padding: 3.2rem 4rem 0;
+}
+
+
+header nav {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 6rem;
+}
+
+header nav ul {
+  display: flex;
+  gap: 3.2rem;
+  list-style: none;
+}
+
+header nav ul li a {
+  font-size: 1.2rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.6;
+}
+
+header nav ul li a:hover {
+  opacity: 1;
+}
+
+
+.seccion1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding-bottom: 8rem;
+  border-bottom: 1px solid rgba(63, 59, 55, 0.25);
+}
+
+.seccion1 h1 {
+  font-family: "PP Editorial New", serif;
+  font-weight: 300;
+  font-size: clamp(6rem, 10vw, 14rem);
+  line-height: 0.9;
+  letter-spacing: -0.03em;
+}
+
+
+.titulo1 {
+  font-style: italic;
+}
+
+.titulo2 {
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  max-width: 16rem;
+  text-align: right;
+  line-height: 1.5;
+  opacity: 0.7;
+  align-self: flex-end;
+  padding-bottom: 0.6rem;
+}
+
+
+.A, article#about {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6rem;
+  padding: 8rem 4rem;
+  border-bottom: 1px solid rgba(63, 59, 55, 0.25);
+  align-items: start;
+}
+
+
+.AL {
+  position: sticky;
+  top: 4rem;
+}
+
+.AL h2 {
+  font-family: "PP Editorial New", serif;
+  font-weight: 300;
+  font-size: clamp(3.6rem, 4.5vw, 6.4rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.ñam {
+  font-style: italic;
+}
+
+.volar {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  padding-top: 0.8rem;
+}
+
+.volar p {
+  font-size: 1.6rem;
+  line-height: 1.65;
+  opacity: 0.8;
+  max-width: 48ch;
+}
+
+.tablas {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.6rem;
+}
+
+.tablas thead th {
+  font-size: 1.0rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  padding-bottom: 1.2rem;
+  text-align: left;
+  border-bottom: 1px solid rgba(63, 59, 55, 0.2);
+}
+
+.tablas tbody tr {
+  border-bottom: 1px solid rgba(63, 59, 55, 0.12);
+  transition: background-color .3s ease;
+}
+
+.tablas tbody tr:hover {
+  background-color: rgba(63, 59, 55, 0.06);
+}
+
+.tablas td {
+  padding: 1.4rem 0;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+.tablas td:first-child {
+  font-weight: 500;
+  width: 50%;
+}
+
+.tablas td:not(:first-child) {
+  opacity: 0.6;
+  font-size: 1.3rem;
+}
+
+.proH {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 4rem 4rem 2.4rem;
+}
+
+.proH h2 {
+  font-family: "PP Editorial New", serif;
+  font-weight: 300;
+}
+
+.subtitulo {
+  font-size: 1.2rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.5;
+}
+
+
+.proD {
+  padding: 0 4rem 8rem;
+  border-bottom: 1px solid rgba(63, 59, 55, 0.25);
+}
+
+
+
+.carta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 0;
+  border-bottom: 1px solid rgba(63, 59, 55, 0.15);
+}
+
+.carta:first-child {
+  border-top: 1px solid rgba(63, 59, 55, 0.15);
+}
+
+.carta:hover {
+  background-color: rgba(63, 59, 55, 0.05);
+  padding-left: 1.2rem;
+  padding-right: 1.2rem;
+  margin-left: -1.2rem;
+  margin-right: -1.2rem;
+}
+
+
+.undiv {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  min-width: 22rem;
+}
+
+.cartas {
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.5;
+  min-width: 6rem;
+}
+
+.año {
+  font-size: 1.2rem;
+  letter-spacing: 0.06em;
+  opacity: 0.45;
+}
+
+
+.unb {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 3.2rem;
+  flex: 1;
+}
+
+.unb a {
+  font-family: "PP Editorial New", serif;
+  font-weight: 300;
+  font-size: clamp(2.2rem, 2.8vw, 4rem);
+  letter-spacing: -0.01em;
+  line-height: 1;
+}
+
+.unb a:hover {
+  letter-spacing: 0.04em;
+  opacity: 1;
+}
+
+.numero {
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  opacity: 0.35;
+  min-width: 2.4rem;
+  text-align: right;
+}
+
+
+
+footer {
+  padding: 8rem 4rem 4rem;
+}
+
+
+
+.contactoS {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: auto auto;
+  gap: 6rem 8rem;
+  align-items: start;
+}
+
+
+.contactoI {
+  font-size: 1.5rem;
+  line-height: 1.7;
+  opacity: 0.75;
+  max-width: 44ch;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+
+.contactoG {
+  grid-column: 2;
+  grid-row: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+
+.contactoC {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid rgba(63, 59, 55, 0.15);
+}
+
+
+.contactoC:first-of-type {
+  border-top: 1px solid rgba(63, 59, 55, 0.15);
+}
+
+
+.contactoC span {
+  font-size: 1.1rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  opacity: 0.45;
+}
+
+.link {
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+.link:hover {
+  opacity: 0.5;
+}
+
+.Gmail {
+  border-bottom: none;
+}
+
+footer nav {
+  grid-column: 1 / -1;
+  grid-row: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 3.2rem;
+  border-top: 1px solid rgba(63, 59, 55, 0.25);
+}
+
+footer nav a {
+  font-size: 1.1rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.45;
+}
+
+footer nav a:hover {
+  opacity: 1;
+}
+
